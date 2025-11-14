@@ -1,0 +1,16 @@
+C:\Users\Aldrin\source\repos\BPNN\BPNN\bin\Debug\net8.0-windows\BPNN.exe
+C:\Users\Aldrin\source\repos\BPNN\BPNN\bin\Debug\net8.0-windows\BPNN.deps.json
+C:\Users\Aldrin\source\repos\BPNN\BPNN\bin\Debug\net8.0-windows\BPNN.runtimeconfig.json
+C:\Users\Aldrin\source\repos\BPNN\BPNN\bin\Debug\net8.0-windows\BPNN.dll
+C:\Users\Aldrin\source\repos\BPNN\BPNN\bin\Debug\net8.0-windows\BPNN.pdb
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.Form1.resources
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.csproj.GenerateResource.cache
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.AssemblyInfoInputs.cache
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.AssemblyInfo.cs
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.csproj.CoreCompileInputs.cache
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.dll
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\refint\BPNN.dll
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.pdb
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\BPNN.genruntimeconfig.cache
+C:\Users\Aldrin\source\repos\BPNN\BPNN\obj\Debug\net8.0-windows\ref\BPNN.dll
